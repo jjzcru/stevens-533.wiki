@@ -14,7 +14,7 @@ We read and parse all the issues from the JSON file, each comment inside the iss
 
 ## Data Hosting
 
-The two JSON files generated in the **Data Fetching** section are large, the *issues* file weighing in at 405.7 MB and the *commits* file weighing in at 16.2 MB, making the process of querying data slow because we would need to mount all the data into memory for each request, as well as create a script for each type of query we would like to perform on the data.
+The two JSON files generated in the [Data Fetching](https://github.com/jjzcru/stevens-533/wiki/Approach#data-fetching) section are large, the *issues* file weighing in at 405.7 MB and the *commits* file weighing in at 16.2 MB, making the process of querying data slow because we would need to mount all the data into memory for each request, as well as create a script for each type of query we would like to perform on the data.
 
 To avoid this, we will host that information in a MongoDB instance; because the data is already in JSON, no custom transformation is required, and they have a query language that supports JSON, making it easier and faster to run queries against the data.
 
