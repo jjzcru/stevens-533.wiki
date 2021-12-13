@@ -1,0 +1,5 @@
+Open source may appear daunting at first, but working on it will help developers improve their skills and build a support network, each open source community is unique. Each group has its own distinct set of members, each with responsibilities and benefits.
+
+Angular, Vue and Svelte have been increasing in their commits and community, while React has been declining but this would be a sign of maturity rather than a dying project, after all, is back by Facebook and it's an integral part of their ecosystem.
+
+We also layout a potential use case for the project and how the community analysis could be improved to better depict how the communities interact outside of GitHub.
