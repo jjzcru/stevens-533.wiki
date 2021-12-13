@@ -27,3 +27,6 @@ In the following table, we are going to display what is the current state of the
 | Issues Closed | 21,541 | 11,182 | 6,196 | 41,469 |
 | Existed since (Year) | 2013 | 2016 | 2016 | 2014 |
 
+- [Previous](https://github.com/jjzcru/stevens-533/wiki/Introduction)
+- [Next](https://github.com/jjzcru/stevens-533/wiki/Approach)
+
