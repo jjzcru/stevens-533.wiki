@@ -197,5 +197,8 @@ This data suggests that all communities are positive in general, but there are s
 
 From the word clouds, we can see that the most used words are **Like** and **Please**, and most uses get used across multiple projects like **thanks**, **thank**, **good**, **no**, **problem**, which suggest that there are no specific words that difference one community from another and overall all the communities are positive because if we take a look at the negative words are words like **no**, **danger** or **problem** which could for fixing a particular problem.
 
+- [Previous](https://github.com/jjzcru/stevens-533/wiki/Experiment-Design)
+- [Next](https://github.com/jjzcru/stevens-533/wiki/Analysis)
+
 
 
