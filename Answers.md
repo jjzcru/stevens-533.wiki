@@ -176,7 +176,7 @@ In this chart we can see that react has more positive (162,415) words that repre
 
 ![Angular Words](https://github.com/jjzcru/stevens-533/raw/main/final/sections/images/angular-words.png)
 
-In the case of angular we have a more positive community than react with 280,779 positive words, which represents 61.7%, compared with the 174,500 negative words which represent 38.3%.
+In the case of angular, we have a more positive community than react with 280,779 positive words, which represents 61.7%, compared with the 174,500 negative words which represent 38.3%.
 
 ![Svelte Words](https://github.com/jjzcru/stevens-533/raw/main/final/sections/images/svelte-words.png)
 
@@ -186,9 +186,8 @@ Next, we have svelte with 35,965 positive words that represent 62.1% and 21,948 
 
 Vue has a total of 44,901 positive words, 65.3%, and 23,821 negative words, 34.7%.
 
-This data suggests that all communities are positive in general, but there are significant differences between them. We will now display the most frequently used words, the top 20, using cloud words, and for each project, we will see if it gives us an indication of what the community looks like.
+This data suggests that all communities are positive in general, but there are significant differences between them. We will now display the most frequently used words, the top 20, using words clouds, and for each project, we will see if it gives us an indication of what the community looks like.
 
-### Word clouds
 | Project | Word Cloud|
 |------|--------|
 |React |<img alt="React cloud words" src="https://github.com/jjzcru/stevens-533/raw/main/final/sections/images/react-word-cloud.png" width="200"/> |
@@ -196,7 +195,7 @@ This data suggests that all communities are positive in general, but there are s
 |Vue |<img alt="Vue cloud words" src="https://github.com/jjzcru/stevens-533/raw/main/final/sections/images/vue-word-cloud.png" width="200"/> |
 |Svelte |<img alt="Svelte cloud words" src="https://github.com/jjzcru/stevens-533/raw/main/final/sections/images/svelte-word-cloud.png" width="200"/> |
 
-From the cloud words, we can see that the most used words are **Like** and **Please**, and most uses get used accross multiple projects like **thanks**, **thank**, **good**, **no**, **problem**, which suggest that there are no specific words that difference one community from another and overall all the communities are positive because if we take a look at the negative words are words like **no**, **danger** or **problem** which could for fixing a particular problem.
+From the word clouds, we can see that the most used words are **Like** and **Please**, and most uses get used across multiple projects like **thanks**, **thank**, **good**, **no**, **problem**, which suggest that there are no specific words that difference one community from another and overall all the communities are positive because if we take a look at the negative words are words like **no**, **danger** or **problem** which could for fixing a particular problem.
 
 
 
