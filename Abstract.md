@@ -5,3 +5,6 @@ Because front-end developers are in high demand, this paper will look at what se
 We hope to shed light on the most popular frameworks (React, Vue, Angular, and Svelte) and their communities by publishing this paper.
 
 After all, one of the fundamental pillars on which open source projects can thrive is a strong community.
+
+- [Previous](https://github.com/jjzcru/stevens-533/wiki/)
+- [Next](https://github.com/jjzcru/stevens-533/wiki/Introduction)
