@@ -9,7 +9,7 @@ Team 7
 - Jose J. Cruz
 
 ## Description
-For this project we created a wiki version alongside with the [pdf](https://github.com/jjzcru/stevens-533/releases/download/final-project/First.time.contributors.guide.for.front-end.frameworks.-.Team.7.-.Akshay.Kunal.Jose.pdf) for a difference experience for reading.
+For this project we created a wiki version alongside with the [pdf](https://github.com/jjzcru/stevens-533/releases/download/final-project/First_time_contributors_guide_for_front-end_frameworks-Team_7-Akshay_Kunal_Jose.pdf) for a difference experience for reading.
 
 This wiki version is more interactive because we can take advantage of the web, the content is the same but the format and the navigation is a little bit different, in each page you will see a link with **Next** and **Previous** to navigate between pages, or if you want to skip the content you can always navigate between pages.
 
@@ -30,7 +30,7 @@ To start reading you can click on [Next](https://github.com/jjzcru/stevens-533/w
 
 ### References
 - [Google Sheet](https://docs.google.com/spreadsheets/d/1kCSmP7JfxME0frL_ENLUykY7tGJhqeuHeMKkMM0uVjE/edit?usp=sharing): Google Sheet use to store and calculate all the information and also display all the charts
-- [Download PDF](https://github.com/jjzcru/stevens-533/releases/download/final-project/First.time.contributors.guide.for.front-end.frameworks.-.Team.7.-.Akshay.Kunal.Jose.pdf)
+- [Download PDF](https://github.com/jjzcru/stevens-533/releases/download/final-project/First_time_contributors_guide_for_front-end_frameworks-Team_7-Akshay_Kunal_Jose.pdf)
 
 
 
